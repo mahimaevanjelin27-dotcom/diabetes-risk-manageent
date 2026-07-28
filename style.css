@@ -1,0 +1,23 @@
+.main{
+    background:#F4F8FB;
+}
+
+h1{
+    color:#0A66C2;
+    text-align:center;
+}
+
+div[data-testid="metric-container"]{
+    background:white;
+    border-radius:12px;
+    padding:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+
+.stButton>button{
+    width:100%;
+    background:#0A66C2;
+    color:white;
+    border-radius:10px;
+    font-size:18px;
+}
