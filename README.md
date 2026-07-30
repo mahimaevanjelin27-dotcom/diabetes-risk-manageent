@@ -1,3 +1,5 @@
+CITS5970
+
 # Diabetes Risk Assessment System
 
 A machine learning web app that predicts diabetes risk based on health details such as glucose level, blood pressure, BMI, insulin, age, and family history.
